@@ -1,0 +1,1 @@
+Please click here for the [JHipster.NET](https://jhipsternet.readthedocs.io/en/latest/) documentation. This includes lots of information and will be helpful if you want to understand the features JHipster.NET currently offers.
